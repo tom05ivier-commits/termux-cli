@@ -1,0 +1,17 @@
+{
+  "name": "scm-termux-cli",
+  "version": "1.0.0",
+  "description": "CLI Termux: wrapper Termux:API dan manajemen paket — The SCM Project",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "author": "Tomi Vier (CEO/Owner) - The SCM Project",
+  "bin": {
+    "termux-cli": "./bin/termux-cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
