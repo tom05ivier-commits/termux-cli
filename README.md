@@ -7,6 +7,7 @@ manajemen paket `pkg`. Dibangun dengan Node.js (ESM), pola sama seperti
 - Versi: 1.0.0
 - Lisensi: GPL-3.0-only
 - Owner: Tomi Vier (CEO/Owner) — The SCM Project
+- Repo: <https://github.com/tom05ivier-commits/termux-cli>
 
 ## Pasang
 
